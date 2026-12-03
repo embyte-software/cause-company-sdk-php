@@ -555,16 +555,16 @@
         },
         {
             "name": "saloonphp/pagination-plugin",
-            "version": "v2.3.0",
+            "version": "v2.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/saloonphp/pagination-plugin.git",
-                "reference": "a61822ca93c1207008941822b00df1d8740a4096"
+                "reference": "57d2dda6ff46b25dffed3f3922b7ad0865d10e90"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/saloonphp/pagination-plugin/zipball/a61822ca93c1207008941822b00df1d8740a4096",
-                "reference": "a61822ca93c1207008941822b00df1d8740a4096",
+                "url": "https://api.github.com/repos/saloonphp/pagination-plugin/zipball/57d2dda6ff46b25dffed3f3922b7ad0865d10e90",
+                "reference": "57d2dda6ff46b25dffed3f3922b7ad0865d10e90",
                 "shasum": ""
             },
             "require": {
@@ -602,10 +602,10 @@
             "description": "Official Pagination Plugin For Saloon v3",
             "homepage": "https://github.com/saloonphp/pagination-plugin",
             "support": {
-                "source": "https://github.com/saloonphp/pagination-plugin/tree/v2.3.0"
+                "source": "https://github.com/saloonphp/pagination-plugin/tree/v2.3.1"
             },
-            "time": "2026-03-25T20:40:25+00:00",
-            "published-time": "2026-03-25T20:40:55+00:00"
+            "time": "2026-12-02T22:21:39+00:00",
+            "published-time": "2026-12-02T22:22:10+00:00"
         },
         {
             "name": "saloonphp/saloon",
